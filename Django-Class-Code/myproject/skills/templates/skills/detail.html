@@ -1,0 +1,9 @@
+<h2>{{ student.name }}</h2>
+<p>Registration: {{ student.registration_no }}</p>
+<p>Department: {{ student.department }}</p>
+{% if student.skills %}
+    <p>Skills: {{ student.skills }}</p>
+{% else %}
+    <p>No skills recorded.</p>
+{% endif %}
+<p><a href="{% url 'skills:list' %}">Back to profiles</a></p>

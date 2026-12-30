@@ -1,0 +1,11 @@
+<h2>Student Skills</h2>
+
+{% for student in students %}
+    <p>
+        {{ student.name }} -
+        {% if student.skills %}{{ student.skills }}{% else %}No skills recorded.{% endif %}
+        <a href="{% url 'skills:detail' student.id %}">View</a>
+    </p>
+{% empty %}
+    <p>No student profiles found.</p>
+{% endfor %}

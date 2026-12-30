@@ -23,6 +23,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('cafe/', include('cafeorder.urls')),
     path('publisher/', include('library.urls')),
+    path('skills/', include('skills.urls')),
     path('', include('myapp.urls')),
 ]+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 

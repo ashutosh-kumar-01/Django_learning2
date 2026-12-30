@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'cafeorder',
     'myapp',
     'library',
+    'skills',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
